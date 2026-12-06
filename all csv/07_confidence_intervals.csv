@@ -1,0 +1,151 @@
+system,test,quantity,estimate,p_value,confidence_level,ci_low,ci_high
+4 unit,Welch t-test,mean cost difference MPA-BGWO2 ($),0,1,99,0,0
+4 unit,Brown-Forsythe,SD difference MPA-BGWO2 ($),0,1,99,0,0
+4 unit,Mann-Whitney U,Hodges-Lehmann median shift MPA-BGWO2 ($),0,1,99,0,0
+4 unit,Kolmogorov-Smirnov,KS statistic D,0,1,99,0,0
+4 unit,Fisher exact,"odds ratio of near-best hit, MPA vs BGWO2",1,1,99,0,inf
+4 unit,Welch t-test,mean cost difference MPA-BGWO2 ($),0,1,95,0,0
+4 unit,Brown-Forsythe,SD difference MPA-BGWO2 ($),0,1,95,0,0
+4 unit,Mann-Whitney U,Hodges-Lehmann median shift MPA-BGWO2 ($),0,1,95,0,0
+4 unit,Kolmogorov-Smirnov,KS statistic D,0,1,95,0,0
+4 unit,Fisher exact,"odds ratio of near-best hit, MPA vs BGWO2",1,1,95,0,inf
+4 unit,Welch t-test,mean cost difference MPA-BGWO2 ($),0,1,90,0,0
+4 unit,Brown-Forsythe,SD difference MPA-BGWO2 ($),0,1,90,0,0
+4 unit,Mann-Whitney U,Hodges-Lehmann median shift MPA-BGWO2 ($),0,1,90,0,0
+4 unit,Kolmogorov-Smirnov,KS statistic D,0,1,90,0,0
+4 unit,Fisher exact,"odds ratio of near-best hit, MPA vs BGWO2",1,1,90,0,inf
+4 unit,Welch t-test,mean cost difference MPA-BGWO2 ($),0,1,80,0,0
+4 unit,Brown-Forsythe,SD difference MPA-BGWO2 ($),0,1,80,0,0
+4 unit,Mann-Whitney U,Hodges-Lehmann median shift MPA-BGWO2 ($),0,1,80,0,0
+4 unit,Kolmogorov-Smirnov,KS statistic D,0,1,80,0,0
+4 unit,Fisher exact,"odds ratio of near-best hit, MPA vs BGWO2",1,1,80,0,inf
+4 unit,Welch t-test,mean cost difference MPA-BGWO2 ($),0,1,70,0,0
+4 unit,Brown-Forsythe,SD difference MPA-BGWO2 ($),0,1,70,0,0
+4 unit,Mann-Whitney U,Hodges-Lehmann median shift MPA-BGWO2 ($),0,1,70,0,0
+4 unit,Kolmogorov-Smirnov,KS statistic D,0,1,70,0,0
+4 unit,Fisher exact,"odds ratio of near-best hit, MPA vs BGWO2",1,1,70,0,inf
+10 unit,Welch t-test,mean cost difference MPA-BGWO2 ($),0.506792,0.329877,99,-0.943106,1.95669
+10 unit,Brown-Forsythe,SD difference MPA-BGWO2 ($),2.26644,0.323636,99,0,4.15966
+10 unit,Mann-Whitney U,Hodges-Lehmann median shift MPA-BGWO2 ($),0,0.342112,99,0,0
+10 unit,Kolmogorov-Smirnov,KS statistic D,0.05,1,99,0,0.2
+10 unit,Fisher exact,"odds ratio of near-best hit, MPA vs BGWO2",1,1,99,0,inf
+10 unit,Welch t-test,mean cost difference MPA-BGWO2 ($),0.506792,0.329877,95,-0.553935,1.56752
+10 unit,Brown-Forsythe,SD difference MPA-BGWO2 ($),2.26644,0.323636,95,0,3.71324
+10 unit,Mann-Whitney U,Hodges-Lehmann median shift MPA-BGWO2 ($),0,0.342112,95,0,0
+10 unit,Kolmogorov-Smirnov,KS statistic D,0.05,1,95,0,0.15
+10 unit,Fisher exact,"odds ratio of near-best hit, MPA vs BGWO2",1,1,95,0,inf
+10 unit,Welch t-test,mean cost difference MPA-BGWO2 ($),0.506792,0.329877,90,-0.369518,1.3831
+10 unit,Brown-Forsythe,SD difference MPA-BGWO2 ($),2.26644,0.323636,90,0,3.71324
+10 unit,Mann-Whitney U,Hodges-Lehmann median shift MPA-BGWO2 ($),0,0.342112,90,0,0
+10 unit,Kolmogorov-Smirnov,KS statistic D,0.05,1,90,0,0.15
+10 unit,Fisher exact,"odds ratio of near-best hit, MPA vs BGWO2",1,1,90,0,inf
+10 unit,Welch t-test,mean cost difference MPA-BGWO2 ($),0.506792,0.329877,80,-0.16609,1.17967
+10 unit,Brown-Forsythe,SD difference MPA-BGWO2 ($),2.26644,0.323636,80,0,3.11974
+10 unit,Mann-Whitney U,Hodges-Lehmann median shift MPA-BGWO2 ($),0,0.342112,80,0,0
+10 unit,Kolmogorov-Smirnov,KS statistic D,0.05,1,80,0,0.1
+10 unit,Fisher exact,"odds ratio of near-best hit, MPA vs BGWO2",1,1,80,0,inf
+10 unit,Welch t-test,mean cost difference MPA-BGWO2 ($),0.506792,0.329877,70,-0.0331986,1.04678
+10 unit,Brown-Forsythe,SD difference MPA-BGWO2 ($),2.26644,0.323636,70,0,3.11974
+10 unit,Mann-Whitney U,Hodges-Lehmann median shift MPA-BGWO2 ($),0,0.342112,70,0,0
+10 unit,Kolmogorov-Smirnov,KS statistic D,0.05,1,70,0,0.1
+10 unit,Fisher exact,"odds ratio of near-best hit, MPA vs BGWO2",1,1,70,0,inf
+20 unit,Welch t-test,mean cost difference MPA-BGWO2 ($),1494.65,1.18051e-05,99,765.29,2224.01
+20 unit,Brown-Forsythe,SD difference MPA-BGWO2 ($),1070.73,4.44398e-05,99,573.08,1409.34
+20 unit,Mann-Whitney U,Hodges-Lehmann median shift MPA-BGWO2 ($),987.814,6.53187e-08,99,666.691,2442.47
+20 unit,Kolmogorov-Smirnov,KS statistic D,1,1.45089e-11,99,1,1
+20 unit,Fisher exact,"odds ratio of near-best hit, MPA vs BGWO2",0,1.54171e-07,99,0,0.143811
+20 unit,Welch t-test,mean cost difference MPA-BGWO2 ($),1494.65,1.18051e-05,95,960.901,2028.4
+20 unit,Brown-Forsythe,SD difference MPA-BGWO2 ($),1070.73,4.44398e-05,95,684.265,1331.28
+20 unit,Mann-Whitney U,Hodges-Lehmann median shift MPA-BGWO2 ($),987.814,6.53187e-08,95,695.162,2047.76
+20 unit,Kolmogorov-Smirnov,KS statistic D,1,1.45089e-11,95,1,1
+20 unit,Fisher exact,"odds ratio of near-best hit, MPA vs BGWO2",0,1.54171e-07,95,0,0.0864234
+20 unit,Welch t-test,mean cost difference MPA-BGWO2 ($),1494.65,1.18051e-05,90,1053.65,1935.66
+20 unit,Brown-Forsythe,SD difference MPA-BGWO2 ($),1070.73,4.44398e-05,90,750.938,1291.03
+20 unit,Mann-Whitney U,Hodges-Lehmann median shift MPA-BGWO2 ($),987.814,6.53187e-08,90,740.97,1832.08
+20 unit,Kolmogorov-Smirnov,KS statistic D,1,1.45089e-11,90,1,1
+20 unit,Fisher exact,"odds ratio of near-best hit, MPA vs BGWO2",0,1.54171e-07,90,0,0.0655894
+20 unit,Welch t-test,mean cost difference MPA-BGWO2 ($),1494.65,1.18051e-05,80,1155.99,1833.32
+20 unit,Brown-Forsythe,SD difference MPA-BGWO2 ($),1070.73,4.44398e-05,80,829.113,1243.64
+20 unit,Mann-Whitney U,Hodges-Lehmann median shift MPA-BGWO2 ($),987.814,6.53187e-08,80,765.102,1684.94
+20 unit,Kolmogorov-Smirnov,KS statistic D,1,1.45089e-11,80,1,1
+20 unit,Fisher exact,"odds ratio of near-best hit, MPA vs BGWO2",0,1.54171e-07,80,0,0.0469627
+20 unit,Welch t-test,mean cost difference MPA-BGWO2 ($),1494.65,1.18051e-05,70,1222.86,1766.45
+20 unit,Brown-Forsythe,SD difference MPA-BGWO2 ($),1070.73,4.44398e-05,70,869.858,1206.82
+20 unit,Mann-Whitney U,Hodges-Lehmann median shift MPA-BGWO2 ($),987.814,6.53187e-08,70,783.411,1496.13
+20 unit,Kolmogorov-Smirnov,KS statistic D,1,1.45089e-11,70,1,1
+20 unit,Fisher exact,"odds ratio of near-best hit, MPA vs BGWO2",0,1.54171e-07,70,0,0.0370582
+40 unit,Welch t-test,mean cost difference MPA-BGWO2 ($),26904.9,1.27872e-20,99,25039.7,28770
+40 unit,Brown-Forsythe,SD difference MPA-BGWO2 ($),2485.79,0.000124845,99,1151.68,3630.15
+40 unit,Mann-Whitney U,Hodges-Lehmann median shift MPA-BGWO2 ($),26337.6,6.79562e-08,99,25054.2,28824.6
+40 unit,Kolmogorov-Smirnov,KS statistic D,1,1.45089e-11,99,1,1
+40 unit,Fisher exact,"odds ratio of near-best hit, MPA vs BGWO2",0,1.54171e-07,99,0,0.143811
+40 unit,Welch t-test,mean cost difference MPA-BGWO2 ($),26904.9,1.27872e-20,95,25538.1,28271.6
+40 unit,Brown-Forsythe,SD difference MPA-BGWO2 ($),2485.79,0.000124845,95,1434.49,3336.05
+40 unit,Mann-Whitney U,Hodges-Lehmann median shift MPA-BGWO2 ($),26337.6,6.79562e-08,95,25400.6,27906.7
+40 unit,Kolmogorov-Smirnov,KS statistic D,1,1.45089e-11,95,1,1
+40 unit,Fisher exact,"odds ratio of near-best hit, MPA vs BGWO2",0,1.54171e-07,95,0,0.0864234
+40 unit,Welch t-test,mean cost difference MPA-BGWO2 ($),26904.9,1.27872e-20,90,25775,28034.7
+40 unit,Brown-Forsythe,SD difference MPA-BGWO2 ($),2485.79,0.000124845,90,1551.35,3182.15
+40 unit,Mann-Whitney U,Hodges-Lehmann median shift MPA-BGWO2 ($),26337.6,6.79562e-08,90,25499.3,27532.2
+40 unit,Kolmogorov-Smirnov,KS statistic D,1,1.45089e-11,90,1,1
+40 unit,Fisher exact,"odds ratio of near-best hit, MPA vs BGWO2",0,1.54171e-07,90,0,0.0655894
+40 unit,Welch t-test,mean cost difference MPA-BGWO2 ($),26904.9,1.27872e-20,80,26036.8,27772.9
+40 unit,Brown-Forsythe,SD difference MPA-BGWO2 ($),2485.79,0.000124845,80,1718.03,3006.12
+40 unit,Mann-Whitney U,Hodges-Lehmann median shift MPA-BGWO2 ($),26337.6,6.79562e-08,80,25637.6,27177
+40 unit,Kolmogorov-Smirnov,KS statistic D,1,1.45089e-11,80,1,1
+40 unit,Fisher exact,"odds ratio of near-best hit, MPA vs BGWO2",0,1.54171e-07,80,0,0.0469627
+40 unit,Welch t-test,mean cost difference MPA-BGWO2 ($),26904.9,1.27872e-20,70,26208,27601.7
+40 unit,Brown-Forsythe,SD difference MPA-BGWO2 ($),2485.79,0.000124845,70,1831.42,2909.24
+40 unit,Mann-Whitney U,Hodges-Lehmann median shift MPA-BGWO2 ($),26337.6,6.79562e-08,70,25838.5,27047.7
+40 unit,Kolmogorov-Smirnov,KS statistic D,1,1.45089e-11,70,1,1
+40 unit,Fisher exact,"odds ratio of near-best hit, MPA vs BGWO2",0,1.54171e-07,70,0,0.0370582
+80 unit,Welch t-test,mean cost difference MPA-BGWO2 ($),93180.5,4.95784e-16,99,82412.9,103948
+80 unit,Brown-Forsythe,SD difference MPA-BGWO2 ($),15548.1,2.00131e-05,99,7743.68,21907
+80 unit,Mann-Whitney U,Hodges-Lehmann median shift MPA-BGWO2 ($),92790.9,6.79562e-08,99,79776.5,100601
+80 unit,Kolmogorov-Smirnov,KS statistic D,1,1.45089e-11,99,1,1
+80 unit,Fisher exact,"odds ratio of near-best hit, MPA vs BGWO2",0,4.50952e-05,99,0,0.325754
+80 unit,Welch t-test,mean cost difference MPA-BGWO2 ($),93180.5,4.95784e-16,95,85299.4,101062
+80 unit,Brown-Forsythe,SD difference MPA-BGWO2 ($),15548.1,2.00131e-05,95,9026.78,20413.4
+80 unit,Mann-Whitney U,Hodges-Lehmann median shift MPA-BGWO2 ($),92790.9,6.79562e-08,95,83952.5,99385.4
+80 unit,Kolmogorov-Smirnov,KS statistic D,1,1.45089e-11,95,1,1
+80 unit,Fisher exact,"odds ratio of near-best hit, MPA vs BGWO2",0,4.50952e-05,95,0,0.197649
+80 unit,Welch t-test,mean cost difference MPA-BGWO2 ($),93180.5,4.95784e-16,90,86668.4,99692.6
+80 unit,Brown-Forsythe,SD difference MPA-BGWO2 ($),15548.1,2.00131e-05,90,9726.08,19618.6
+80 unit,Mann-Whitney U,Hodges-Lehmann median shift MPA-BGWO2 ($),92790.9,6.79562e-08,90,84859.9,98500.1
+80 unit,Kolmogorov-Smirnov,KS statistic D,1,1.45089e-11,90,1,1
+80 unit,Fisher exact,"odds ratio of near-best hit, MPA vs BGWO2",0,4.50952e-05,90,0,0.150867
+80 unit,Welch t-test,mean cost difference MPA-BGWO2 ($),93180.5,4.95784e-16,80,88179.3,98181.7
+80 unit,Brown-Forsythe,SD difference MPA-BGWO2 ($),15548.1,2.00131e-05,80,10803.8,18652.8
+80 unit,Mann-Whitney U,Hodges-Lehmann median shift MPA-BGWO2 ($),92790.9,6.79562e-08,80,86143.5,97438.4
+80 unit,Kolmogorov-Smirnov,KS statistic D,1,1.45089e-11,80,1,1
+80 unit,Fisher exact,"odds ratio of near-best hit, MPA vs BGWO2",0,4.50952e-05,80,0,0.108779
+80 unit,Welch t-test,mean cost difference MPA-BGWO2 ($),93180.5,4.95784e-16,70,89166.7,97194.4
+80 unit,Brown-Forsythe,SD difference MPA-BGWO2 ($),15548.1,2.00131e-05,70,11823.1,18001.2
+80 unit,Mann-Whitney U,Hodges-Lehmann median shift MPA-BGWO2 ($),92790.9,6.79562e-08,70,87225.5,96933.4
+80 unit,Kolmogorov-Smirnov,KS statistic D,1,1.45089e-11,70,1,1
+80 unit,Fisher exact,"odds ratio of near-best hit, MPA vs BGWO2",0,4.50952e-05,70,0,0.0862457
+100 unit,Welch t-test,mean cost difference MPA-BGWO2 ($),173925,3.31495e-15,99,151837,196014
+100 unit,Brown-Forsythe,SD difference MPA-BGWO2 ($),32914.5,0.00101326,99,14439.7,41966.9
+100 unit,Mann-Whitney U,Hodges-Lehmann median shift MPA-BGWO2 ($),191471,6.79562e-08,99,155909,198646
+100 unit,Kolmogorov-Smirnov,KS statistic D,1,1.45089e-11,99,1,1
+100 unit,Fisher exact,"odds ratio of near-best hit, MPA vs BGWO2",0,7.70857e-07,99,0,0.179093
+100 unit,Welch t-test,mean cost difference MPA-BGWO2 ($),173925,3.31495e-15,95,157763,190088
+100 unit,Brown-Forsythe,SD difference MPA-BGWO2 ($),32914.5,0.00101326,95,19896.8,40354.4
+100 unit,Mann-Whitney U,Hodges-Lehmann median shift MPA-BGWO2 ($),191471,6.79562e-08,95,162621,196976
+100 unit,Kolmogorov-Smirnov,KS statistic D,1,1.45089e-11,95,1,1
+100 unit,Fisher exact,"odds ratio of near-best hit, MPA vs BGWO2",0,7.70857e-07,95,0,0.108205
+100 unit,Welch t-test,mean cost difference MPA-BGWO2 ($),173925,3.31495e-15,90,160572,187279
+100 unit,Brown-Forsythe,SD difference MPA-BGWO2 ($),32914.5,0.00101326,90,22407.8,39277.8
+100 unit,Mann-Whitney U,Hodges-Lehmann median shift MPA-BGWO2 ($),191471,6.79562e-08,90,163439,196241
+100 unit,Kolmogorov-Smirnov,KS statistic D,1,1.45089e-11,90,1,1
+100 unit,Fisher exact,"odds ratio of near-best hit, MPA vs BGWO2",0,7.70857e-07,90,0,0.0823593
+100 unit,Welch t-test,mean cost difference MPA-BGWO2 ($),173925,3.31495e-15,80,163671,184179
+100 unit,Brown-Forsythe,SD difference MPA-BGWO2 ($),32914.5,0.00101326,80,24765.6,37932.8
+100 unit,Mann-Whitney U,Hodges-Lehmann median shift MPA-BGWO2 ($),191471,6.79562e-08,80,174977,195738
+100 unit,Kolmogorov-Smirnov,KS statistic D,1,1.45089e-11,80,1,1
+100 unit,Fisher exact,"odds ratio of near-best hit, MPA vs BGWO2",0,7.70857e-07,80,0,0.0591686
+100 unit,Welch t-test,mean cost difference MPA-BGWO2 ($),173925,3.31495e-15,70,165696,182155
+100 unit,Brown-Forsythe,SD difference MPA-BGWO2 ($),32914.5,0.00101326,70,26316.2,37008.7
+100 unit,Mann-Whitney U,Hodges-Lehmann median shift MPA-BGWO2 ($),191471,6.79562e-08,70,184001,195119
+100 unit,Kolmogorov-Smirnov,KS statistic D,1,1.45089e-11,70,1,1
+100 unit,Fisher exact,"odds ratio of near-best hit, MPA vs BGWO2",0,7.70857e-07,70,0,0.0467934
